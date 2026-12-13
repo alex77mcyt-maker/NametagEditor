@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "nametageditor",
+  "version": "1.0",
+  "name": "NametagEditor",
+  "description": "Nickname and skin administration",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.nametageditor.NametagEditorMod"] },
+  "mixins": ["nametageditor.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}

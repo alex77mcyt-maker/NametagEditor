@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.nametageditor.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["PlayerMixin", "PlayerAccessor", "ServerPlayerMixin", "PlayerListMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
